@@ -7,7 +7,7 @@
 Pterodactyl runs all of our game servers in isolated Docker containers. We can then manage these game servers through the Pterodacyl UI panel, as well as the SFTP access it provides.
 ![Pterodactyl](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_ungrouped.png?raw=true "Pterodactyl")
 
-We two BungeeCord servers, referred to as our Proxy server, to connect several of these servers together. This is used to make maintaining the whitelist easy across all these servers, and for our Survival server plays an instrumental role in the Resource World experience. This is explained further below.
+We use two BungeeCord servers, referred to as our Proxy server, to connect several of these servers together. This is used to make maintaining the whitelist easy across all these servers, and for our Survival server plays an instrumental role in the Resource World experience. This is explained further below.
 
 While all these servers sit alongside each other, the diagram below represents the visual hierarchy that takes place.
 
