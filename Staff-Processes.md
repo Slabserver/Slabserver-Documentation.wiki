@@ -1,7 +1,7 @@
 # Ban policies
 
 ## AdvancedBan
-All Minecraft bans are handled through AdvancedBan, a plugin which logs their ban to a database that our Bungee networks connect to. This means any Minecraft ban applies to all servers within our networks, including Slabserver, the Resource world, Creative, Modded, Minigames, etc. AdvancedBan also allows us to set temporary bans, which vanilla Minecraft does not support -- this reduces the likelihood of staff forgetting to lift a temporary ban.
+All Minecraft bans are handled through AdvancedBan, a plugin which logs their ban to a database that our Bungee networks connect to. This means any Minecraft ban applies to all servers within our networks, including Slabserver, the Resource world, Creative, Modded, Minigames, etc. AdvancedBan also allows us to set temporary bans, which vanilla Minecraft commands do not support. This reduces the likelihood of staff forgetting to lift a temporary ban.
 
 
 ## Disclosure
@@ -9,7 +9,7 @@ In general, we do not share ban information or divulge many details about bans, 
 1. To respect the privacy of the member in question.  
    The member may not wish others to know what they have done, particularly if they are remorseful, and in most cases, we have no reason to expose their mistake to others.
 2. To avoid speculation and public drama.  
-   We are interested in keeping the peace within the community. Bans can become a controversial topic, and information spread through word of mouth can be twisted into a completely different meaning. This can still happen if the member in question chooses to discuss it openly or to their friends, particularly if they are being dishonest and scapegoating the staff team, but this policy helps keep these incidents to a minimum.
+   We are interested in keeping the peace within the community. Bans can become a controversial topic, and information spread through word of mouth can be twisted into a completely different meaning. This can still happen if the member in question chooses to discuss it openly or to their friends, particularly if they are being dishonest or scapegoating the staff team, but this policy helps keep these incidents to a minimum.
 3. To protect our sources.  
    Sometimes we receive anonymous reports from members in the community, and divulging information provided by them can lead to them being discovered by others and retaliated against. To protect their anonymity, we are sometimes unable to divulge information crucial to our decision.
 
