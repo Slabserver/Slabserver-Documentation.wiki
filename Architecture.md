@@ -1,6 +1,7 @@
 ## Introduction
 
-<img align="right" width="100" height="100" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/dedicated/pterodactyl.png">Our game servers are hosted on a dedicated Ubuntu server in Canada, rented through SoYouStart. In order to configure and manage our game servers, we utilise Pterodactyl.
+<img align="right" width="100" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/dedicated/pterodactyl.png">
+Our game servers are hosted on a dedicated Ubuntu server in Canada, rented through SoYouStart. In order to configure and manage our game servers, we utilise Pterodactyl.
 
 ## Game Servers
 
@@ -14,12 +15,23 @@ While all these servers sit alongside each other, the diagram below represents t
 ![Game Servers](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_grouped.png?raw=true "Game Servers")
 
 ## Main Network
+<img align="right" width="500" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/networks/main_network.png">
+
+
 Our main network handles the survival and resource world, and collectively is considered to be our "Main" server.
-![Main Network](https://github.com/Slabserver/Slabserver-Documentation/blob/main/networks/main_network.png?raw=true "Main Network")
+We use MySQL databases for a number of use-cases:
+- Synchronising entity data between Survival and Resource servers
+- Synchronising staff members [PremiumVanish](https://www.spigotmc.org/resources/premiumvanish-stay-hidden-bungee-support.14404/) status between Survival and Resource servers
+- Storing [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) data
+- Storing [Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) player analytics
+
+For these databases, [PHPMyAdmin](https://www.phpmyadmin.net/) provides a web interface for access and administration.
 
 ## Second Network
 
 ![Second Network](https://github.com/Slabserver/Slabserver-Documentation/blob/main/networks/second_network.png?raw=true "Second Network")
+
+Whitelist database?
 
 ## Complete Network
 
