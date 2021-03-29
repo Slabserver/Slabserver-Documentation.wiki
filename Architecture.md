@@ -33,7 +33,7 @@ Our proxy servers handle connections to all other game servers that sit 'below' 
 For all of our databases, [phpMyAdmin](https://www.phpmyadmin.net/) provides a useful web interface for access and administration.
 
 ## Main Network
-<img align="right" width="500" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/networks/main_network.png"></img>
+<img align="right" width="600" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/networks/main_network.png"></img>
 
 
 Our main network handles the survival and resource world, and collectively is considered to be our "Main" server.
