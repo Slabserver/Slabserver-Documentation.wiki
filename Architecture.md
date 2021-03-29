@@ -15,7 +15,7 @@ While all these servers sit alongside each other, the diagram below represents t
 ![Game Servers](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_grouped.png?raw=true "Game Servers")
 
 ## Proxy Servers
-<img align="right" width="500" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_proxies/game_proxies.png">
+<img align="right" width="600" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_proxies/game_proxies.png">
 
 Our proxy servers handle connections to all other game servers that sit 'below' them in the hierarchy. Both Proxy servers utilise a shared set of MySQL databases for a number of use cases:
 
