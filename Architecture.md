@@ -37,7 +37,9 @@ For all of our databases, [phpMyAdmin](https://www.phpmyadmin.net/) provides a u
 
 
 Our main network handles the survival and resource world, and collectively is considered to be our "Main" server.
+
 In addition to the Proxy Databases, we use more MySQL databases in the main network for the following use cases:
+
 - __[Resource World](https://docs.google.com/document/d/1mAUcbHMjBmDPOlGVmBZv9uOlfmKlUozNxNB5qkJeqpY/edit) Gatekeeper database__
   - Writes to this database to save entity data before transferring servers
   - Reads from this database to load entity data upon transferring servers
@@ -46,7 +48,7 @@ In addition to the Proxy Databases, we use more MySQL databases in the main netw
   - Reads to this database to restore previous server data
 - __[Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) database__
   - Writes to this database to log player analytics
-
+<br><br><br>
 ## Complete Network
 
 While the above diagrams are broken down for easy visual reference and explanation, below is the complete network of all technical aspects of our community servers. Please note this is for completeness, rather than acting as aesthetic or extensive documentation, but should you have any questions feel welcome to ask us directly.
