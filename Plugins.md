@@ -16,7 +16,6 @@
 | RawStats* | Can display various player stats in sidebar, fun game to play with the admods around |
 | ShulkerSaver* | Prevents shulker boxes being eaten by the end platform |
 | TAB BukkitBridge | Custom tablist |
-| TunnelAdvancements* | secret advancements mhm |
 | Venturechat | cross-server chat |
 | Worldborder | |
 
