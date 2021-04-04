@@ -41,7 +41,7 @@
 | LuckPerms | Handles permission groups of players |
 | OpenInv | Allows remote access to player inventories and Ender Chests |
 | PetOwner/CollarCheck* | Pet owner checks with self written patch |
-| PremiumVanish** | Allows us to sneaky spy on you guys to confirm xraying |
+| PremiumVanish | Allows us to sneaky spy on you guys to confirm xraying |
 | Plan | Primarily used to get info about the geological distribution of our playerbase |
 Spark | Server health monitoring, also does the /tps command |
 WorldEdit | Integrates with CoreProtect for easier operating |
