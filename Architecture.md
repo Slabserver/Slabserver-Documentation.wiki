@@ -1,11 +1,12 @@
 ## Introduction
 
 <img align="right" width="100" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/dedicated/pterodactyl.png">
-Our game servers are hosted on a dedicated Ubuntu server in Canada, rented through SoYouStart. In order to configure and manage our game servers, we utilise Pterodactyl.
+
+Our game servers are hosted on a dedicated Ubuntu server in Canada, rented through SoYouStart. In order to configure and manage our game servers and various community bots, we utilise [Pterodactyl](https://pterodactyl.io/).
 
 ## Game Servers
 
-Pterodactyl runs all of our game servers in isolated Docker containers. We can then manage these game servers through the Pterodacyl UI panel, as well as the SFTP access it provides.
+Pterodactyl runs all of our game servers and bots in isolated Docker containers. We can then manage these game servers and bots through the Pterodacyl UI panel, as well as the SFTP access it provides.
 ![Pterodactyl](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_ungrouped.png?raw=true "Pterodactyl")
 
 We use two BungeeCord servers, referred to as our Proxy server, to connect several servers together. These Proxies makes maintaining our whitelist easy across all these servers, and Proxy 1 plays an instrumental role in the Resource World experience. This is explained further below.
