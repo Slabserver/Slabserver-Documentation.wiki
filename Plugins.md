@@ -4,57 +4,57 @@
 
 | Plugin | Description |
 | - | - |
-| AFKSleep* | Handles sleep, afk/idle states and Discord playerlist |
-| Bouncer* | Handles Resource World infrastructure (Bungee level) |
-| DiscordSRV | Handles #ingamechat |
-| Dynmap | |
-| F3name | Provides server information in F3 screen
-| FastChunkPregenerator | |
+| [AFKSleep](https://github.com/chrissamael/AfkSleep)* | Handles sleep, afk/idle states and Discord playerlist |
+| [Bouncer](https://github.com/Slabserver/bouncer)* | Handles Resource World infrastructure (Bungee level) |
+| [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Handles #ingamechat |
+| [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | https://map.slabserver.org |
+| [F3name](https://www.spigotmc.org/resources/f3name-edit-your-server-brand-in-debug-screen.58997/) | Provides server information in F3 screen
+| [FastChunkPregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) | |
 | Fireworks* | Custom firework recipes |
-| Gatekeeper* | Handles RW infrastructure (Paper level) |
+| [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles RW infrastructure (Paper level) |
 | LightningFire* ** | Prevents lightning from starting fires and torching bases |
-| RawStats* | Can display various player stats in sidebar, fun game to play with the admods around |
+| [RawStats](https://github.com/GoldenDelicios/RawStats)* | Can display various player stats in sidebar, fun game to play with the admods around |
 | ShulkerSaver* | Prevents shulker boxes being eaten by the end platform |
-| TAB BukkitBridge | Custom tablist |
-| Venturechat | Cross-server chat |
-| Worldborder | |
+| [TAB](https://www.spigotmc.org/resources/tab-1-7-x-1-16-5-free-version.57806/) | Custom tablist |
+| [Venturechat](https://www.spigotmc.org/resources/venturechat.771/) | Cross-server chat |
+| [Worldborder](https://www.spigotmc.org/resources/worldborder.60905/) | |
 
 ## Datapacks
 
 | Datapack | Description |
 | - | - |
-| Ender Evolution** | Endermites to Shulkers |
-| Etho Wrench* | Ultimate block rotator |
-| The Tunnel | Ultimate Slabserver secret puzzle |
-| Slab Custom Advancements* | |
+| [Ender Evolution](https://github.com/Slabserver/Datapacks-S3/tree/main/shulkermite)** | Endermites to Shulkers |
+| [Etho Wrench](https://github.com/Slabserver/Datapacks-S3/tree/main/ethos-wrench)* | Ultimate block rotator |
+| [The Tunnel](https://github.com/Slabserver/Datapacks-S3/tree/main/tunnel) | Ultimate Slabserver secret puzzle |
+| [Slab Custom Advancements](https://github.com/Slabserver/Datapacks-S3/tree/main/slabservers3)* | |
 
 ## Server Administration
 
 | Plugin | Description |
 | - | - |
-| AdvancedBan | Allows for synchronized bans across the network and tempbans |
+| [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/) | Allows for synchronized bans across the network and tempbans |
 | Camera* | A better, survival-admod-friendly spectator mode |
-| CoreProtect | Logs interactions in the world to a database |
-| EntityDetection | Helps with lagbusting |
-| EntityGlo* | Helps with lagbusting and by making things shiny |
-| InventoryRollback | We can bring back your stuff if you died to a glitch or bug |
-| LuckPerms | Handles permission groups of players |
-| OpenInv | Allows remote access to player inventories and Ender Chests |
+| [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) | Logs interactions in the world to a database |
+| [EntityDetection](https://www.spigotmc.org/resources/entitydetection-tile-entity-support.20588) | Helps with lagbusting |
+| [EntityGlo](https://github.com/Slabserver/EntityGlo)* | Helps with lagbusting and by making things shiny |
+| [InventoryRollback](https://www.spigotmc.org/resources/inventory-rollback.48074/) | We can bring back your stuff if you died to a glitch or bug |
+| [LuckPerms](https://luckperms.net/) | Handles permission groups of players |
+| [OpenInv](https://dev.bukkit.org/projects/openinv) | Allows remote access to player inventories and Ender Chests |
 | PetOwner/CollarCheck* | Pet owner checks with self written patch |
-| PremiumVanish | Allows us to sneaky spy on you guys to confirm xraying |
-| Plan | Primarily used to get info about the geological distribution of our playerbase |
-Spark | Server health monitoring, also does the /tps command |
-WorldEdit | Integrates with CoreProtect for easier operating |
+| [PremiumVanish](https://www.spigotmc.org/resources/premiumvanish-stay-hidden-bungee-support.14404/) | Allows us to sneaky spy on you guys to confirm xraying |
+| [Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) | Primarily used to get info about the geological distribution of our playerbase |
+[Spark](https://www.spigotmc.org/resources/spark.57242/) | Server health monitoring, also does the /tps command |
+[WorldEdit](https://dev.bukkit.org/projects/worldedit) | Integrates with CoreProtect for easier operating |
 
 ## Dependency Plugins / APIs (other plugins need these to work)
 
 | Plugin | Description |
 | - | - |
-| PlaceholderAPI | 
-| ProtocolLib |
-| Vault | 
-| XGlow | 
-| yamler |
+| [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | 
+| [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) |
+| [Vault](https://www.spigotmc.org/resources/vault.34315) | 
+| [XGlow](https://www.spigotmc.org/resources/xglow.85325/) | 
+| [yamler](https://www.spigotmc.org/resources/yamler.315/) |
 
 ##
 ~~~
