@@ -5,13 +5,13 @@
 | Plugin | Description |
 | - | - |
 | [AFKSleep](https://github.com/chrissamael/AfkSleep)* | Handles sleep, afk/idle states and Discord playerlist |
-| [Bouncer](https://github.com/Slabserver/bouncer)* | Handles Resource World infrastructure (Bungee level) |
+| [Bouncer](https://github.com/Slabserver/bouncer)* | Handles Resource World infrastructure (Bungee level) and network whitelist |
 | [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Handles #ingamechat |
 | [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | https://map.slabserver.org |
 | [F3name](https://www.spigotmc.org/resources/f3name-edit-your-server-brand-in-debug-screen.58997/) | Provides server information in F3 screen
 | [FastChunkPregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) | |
 | Fireworks* | Custom firework recipes |
-| [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles RW infrastructure (Paper level) |
+| [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles Resource World infrastructure (Paper level) |
 | LightningFire* ** | Prevents lightning from starting fires and torching bases |
 | [RawStats](https://github.com/GoldenDelicios/RawStats)* | Can display various player stats in sidebar, fun game to play with the admods around |
 | ShulkerSaver* | Prevents shulker boxes being eaten by the end platform |
