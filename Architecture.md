@@ -6,7 +6,7 @@ Our game servers are hosted on a dedicated Ubuntu server in Canada, rented throu
 
 ## Game Servers
 
-Pterodactyl runs all of our game servers and bots in isolated Docker containers. We can then manage these game servers and bots through the Pterodacyl UI panel, as well as the SFTP access it provides.
+Pterodactyl runs all of our game servers in isolated Docker containers. We can then manage these game servers through the Pterodacyl UI panel, as well as the SFTP access it provides.
 ![Pterodactyl](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_ungrouped.png?raw=true "Pterodactyl")
 
 We use two BungeeCord servers, referred to as our Proxy server, to connect several servers together. These Proxies makes maintaining our whitelist easy across all these servers, and Proxy 1 plays an instrumental role in the Resource World experience. This is explained further below.
@@ -15,9 +15,30 @@ While all these servers sit alongside each other, the diagram below represents t
 
 ![Game Servers](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_grouped.png?raw=true "Game Servers")
 
+## Bots
+
+While detailed here in their own section, these bots are hosted and managed via Pterodactyl much like our game servers. In fact, for Pterodactyl and Docker there is almost no functional difference between a game server and a bot. Hosting these bots via Pterodactyl helps to keep most staff applications managed through a single functional UI.
+
+![Bots](https://github.com/Slabserver/Slabserver-Documentation/blob/main/bots/bots.png?raw=true "Bots")
+
+We run bots on our dedicated server for the following use cases:
+
+- __Applications bot__
+  - Posts server applications in an #applications channel, sends whitelist command to our servers.
+- __Modbot__
+  - An admin-helping, IP sharing, FAQ posting, ping checking, timezone converting, reminding (and plenty more!) bot.
+- __Emoji Roles bot__
+  - Assigning roles when reacting to certain messages, as seen in our #welcome channel.
+- __Playerlist bot__
+  - Handles checking player count and player statuses across Survival and Resource servers when !playerlist is used in #ingamechat.
+- __Snacker/Inactivity bot__
+  - Assigns member the Inactive role if they do not speak in the Discord for three weeks.
+- __Music bot__
+  - Plays YouTube and Soundcloud songs in our Music channels, utilising a [publicly available bot](https://github.com/jagrosh/MusicBot).
+
 ## Proxy Servers
 Our proxy servers handle connections to all other game servers that sit 'below' them in the hierarchy.
-![Proxy Servers](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_proxies/game_proxies.png?raw=true "Proxy Servers")
+![Proxy Servers](https://github.com/Slabserver/Slabserver-Documentation/blob/main/proxy_servers/proxy_servers.png?raw=true "Proxy Servers")
 
  Both Proxy servers utilise a shared set of MySQL databases for a number of use cases:
 
