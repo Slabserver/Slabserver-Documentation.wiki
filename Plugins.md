@@ -25,7 +25,7 @@
 | - | - |
 | [Ender Evolution](https://github.com/Slabserver/Datapacks-S3/tree/main/shulkermite)** | Endermites to Shulkers |
 | [Etho Wrench](https://github.com/Slabserver/Datapacks-S3/tree/main/ethos-wrench)* | Ultimate block rotator |
-| [The Tunnel](https://github.com/Slabserver/Datapacks-S3/tree/main/tunnel) | Ultimate Slabserver secret puzzle |
+| [The Tunnel](https://github.com/Slabserver/Datapacks-S3/tree/main/tunnel)* | Ultimate Slabserver secret puzzle |
 | [Slab Custom Advancements](https://github.com/Slabserver/Datapacks-S3/tree/main/slabservers3)* | |
 
 ## Server Administration
