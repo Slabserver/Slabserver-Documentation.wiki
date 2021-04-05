@@ -21,14 +21,14 @@ Our proxy servers handle connections to all other game servers that sit 'below' 
 
  Both Proxy servers utilise a shared set of MySQL databases for a number of use cases:
 
-- __[Whitelist](https://github.com/Slabserver/Slabserver-Documentation/blob/main/whitelist.png) database__
+- __Whitelist database__
   - Writes to this database to whitelist new players.
   - Reads from this database to authenticate connections.
-- __[AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/) database__
+- __AdvancedBan database__
   - Reads from this database to prevent banned members connecting.
-- __[LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) database__
+- __LuckPerms database__
   - Reads from this database to synchronise permissions across the Bungee network.
-- __[PremiumVanish](https://www.spigotmc.org/resources/premiumvanish-stay-hidden-bungee-support.14404/) database__
+- __PremiumVanish database__
   - Reads from this database to synchronise staff members vanished status across the Bungee network.
 
 For all of our databases, [phpMyAdmin](https://www.phpmyadmin.net/) provides a useful web interface for access and administration.
@@ -41,13 +41,13 @@ Our main network handles the survival and resource world, and collectively is co
 
 In addition to the Proxy Databases, we use more MySQL databases in the main network for the following use cases:
 <br><br>
-- __[Resource World](https://docs.google.com/document/d/1mAUcbHMjBmDPOlGVmBZv9uOlfmKlUozNxNB5qkJeqpY/edit) Gatekeeper database__
+- __Resource World Gatekeeper database__
   - Writes to this database to save entity data before transferring servers
   - Reads from this database to load entity data upon transferring servers
-- __[CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) database__
+- __CoreProtect database__
   - Writes to this database to log player progression and history
   - Reads to this database to restore previous server data
-- __[Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) database__
+- __Plan database__
   - Writes to this database to log player analytics
 
 As noted in the diagram, the Resource server does not interact with the Survival server directly, and vice versa. Players transferring from one server to another will go via the Proxy. The same is true of chatlogs too - note that messages are also not sent from the Resource Server to #ingamechat directly.
