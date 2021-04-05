@@ -74,9 +74,6 @@ In addition to the Proxy Databases, we use more MySQL databases in the main netw
 As noted in the diagram, the Resource server does not interact with the Survival server directly, and vice versa. Players transferring from one server to another will go via the Proxy. The same is true of chatlogs too - note that messages are also not sent from the Resource Server to #ingamechat directly.
 <br>
 
-## Complete Network
-
-While the above diagrams are broken down for easy visual reference and explanation, below is the complete network of all technical aspects of our community servers. Please note this is for completeness, rather than acting as aesthetic or extensive documentation, but should you have any questions feel welcome to ask us directly.
 # 
 Rendered with [Diagrams](https://diagrams.mingrammer.com) by mingrammer
 
