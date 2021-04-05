@@ -32,7 +32,7 @@ We run bots on our dedicated server for the following use cases:
 - __Playerlist bot__
   - Handles checking player count and player statuses across Survival and Resource servers when !playerlist is used in #ingamechat.
 - __Snacker/Inactivity bot__
-  - Assigns member the Inactive role if they do not speak in the Discord for three weeks.
+  - Posts Etho-themed welcome messages in #general. Assigns member the Inactive role if they do not speak in the Discord for three weeks.
 - __Music bot__
   - Plays YouTube and Soundcloud songs in our Music channels, utilising a [publicly available bot](https://github.com/jagrosh/MusicBot).
 
