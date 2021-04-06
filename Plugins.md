@@ -9,15 +9,15 @@
 | [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Handles #ingamechat |
 | [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | https://map.slabserver.org |
 | [F3name](https://www.spigotmc.org/resources/f3name-edit-your-server-brand-in-debug-screen.58997/) | Provides server information in F3 screen
-| [FastChunkPregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) | |
-| Fireworks* | Custom firework recipes |
+| [FastChunkPregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) | Used to pre-generate chunks, primarily in the Resource World |
+| Fireworks* | Adds firework recipes to the crafting recipe book |
 | [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles Resource World infrastructure (Paper level) |
 | LightningFire* ** | Prevents lightning from starting fires and torching bases |
 | [RawStats](https://github.com/GoldenDelicios/RawStats)* | Can display various player stats in sidebar, fun game to play with the admods around |
-| ShulkerSaver* | Prevents shulker boxes being eaten by the end platform |
+| [ShulkerSaver](https://github.com/GoldenDelicios/ShulkerSaver)* | Prevents shulker boxes being eaten by the end platform |
 | [TAB](https://www.spigotmc.org/resources/tab-1-7-x-1-16-5-free-version.57806/) | Custom tablist |
 | [Venturechat](https://www.spigotmc.org/resources/venturechat.771/) | Cross-server chat |
-| [Worldborder](https://www.spigotmc.org/resources/worldborder.60905/) | |
+| [Worldborder](https://www.spigotmc.org/resources/worldborder.60905/) | Used to trim the Nether prior to the 1.16 Nether Update |
 
 ## Datapacks
 
@@ -33,14 +33,14 @@
 | Plugin | Description |
 | - | - |
 | [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/) | Allows for synchronized bans across the network and tempbans |
-| Camera* | A better, survival-admod-friendly spectator mode |
+| [Camera](https://github.com/GoldenDelicios/CameraPlugin)* | A better, survival-admod-friendly spectator mode |
 | [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) | Logs interactions in the world to a database |
 | [EntityDetection](https://www.spigotmc.org/resources/entitydetection-tile-entity-support.20588) | Helps with lagbusting |
 | [EntityGlo](https://github.com/Slabserver/EntityGlo)* | Helps with lagbusting and by making things shiny |
 | [InventoryRollback](https://www.spigotmc.org/resources/inventory-rollback.48074/) | We can bring back your stuff if you died to a glitch or bug |
 | [LuckPerms](https://luckperms.net/) | Handles permission groups of players |
 | [OpenInv](https://dev.bukkit.org/projects/openinv) | Allows remote access to player inventories and Ender Chests |
-| PetOwner/CollarCheck* | Pet owner checks with self written patch |
+| [CollarCheck](https://github.com/GoldenDelicios/CollarCheck)* | Pet owner checks |
 | [PremiumVanish](https://www.spigotmc.org/resources/premiumvanish-stay-hidden-bungee-support.14404/) | Allows us to sneaky spy on you guys to confirm xraying |
 | [Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) | Primarily used to get info about the geological distribution of our playerbase |
 [Spark](https://www.spigotmc.org/resources/spark.57242/) | Server health monitoring, also does the /tps command |
