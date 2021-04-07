@@ -19,7 +19,7 @@ We recognize this also has several downsides, and we may divulge limited informa
 ## Standardized punishments
 In an effort to enforce our rules consistently, we have created a document of standardized punishments for common infractions on our servers, with differing levels of punishment based on the severity of the infraction. If we find ourselves unsure between two severity levels, we assume the best and go with the lower severity.
 
-[Link to the spreadsheet here](TODO)
+[Link to the spreadsheet here](https://docs.google.com/spreadsheets/d/1n1aRS7LhCoJ7NQsZTOf38d79pxAgzwfViI0bOrYLXnE/edit?usp=sharing)
 
 We reserve the right to make modifications to the standards, as well as to make exceptions if we believe the situation warrants it. Any infraction not covered by the document is handled on a case-by-case basis.
 
