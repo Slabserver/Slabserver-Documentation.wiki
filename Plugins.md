@@ -34,13 +34,14 @@
 | - | - |
 | [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/) | Allows for synchronized bans across the network and tempbans |
 | [Camera](https://github.com/GoldenDelicios/CameraPlugin)* | A better, survival-admod-friendly spectator mode |
+| [CollarCheck](https://github.com/GoldenDelicios/CollarCheck)* | Pet owner checks |
 | [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) | Logs interactions in the world to a database |
 | [EntityDetection](https://www.spigotmc.org/resources/entitydetection-tile-entity-support.20588) | Helps with lagbusting |
 | [EntityGlo](https://github.com/Slabserver/EntityGlo)* | Helps with lagbusting and by making things shiny |
 | [InventoryRollback](https://www.spigotmc.org/resources/inventory-rollback.48074/) | We can bring back your stuff if you died to a glitch or bug |
 | [LuckPerms](https://luckperms.net/) | Handles permission groups of players |
+| [MarkerUtils](https://github.com/GoldenDelicios/MarkerUtils)* | Provides additional utilities for Dynmap markers |
 | [OpenInv](https://dev.bukkit.org/projects/openinv) | Allows remote access to player inventories and Ender Chests |
-| [CollarCheck](https://github.com/GoldenDelicios/CollarCheck)* | Pet owner checks |
 | [PremiumVanish](https://www.spigotmc.org/resources/premiumvanish-stay-hidden-bungee-support.14404/) | Allows us to sneaky spy on you guys to confirm xraying |
 | [Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/) | Primarily used to get info about the geological distribution of our playerbase |
 [Spark](https://www.spigotmc.org/resources/spark.57242/) | Server health monitoring, also does the /tps command |
