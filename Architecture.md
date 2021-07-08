@@ -27,6 +27,8 @@ We run bots on our dedicated server for the following use cases:
   - Posts server applications in an #applications channel, sends whitelist command to our servers.
 - __Modbot__
   - An IP sharing, FAQ posting, ping checking, timezone converting, server restarting, reminding (and plenty more!) bot.
+- __Chester__
+  - Our wonderful Modmail bot, that will forward any DM you send it to a private staff channel, for all of the team to see.
 - __Emoji Roles bot__
   - Assigning roles when reacting to certain messages, as seen in our #welcome channel.
 - __Playerlist bot__
