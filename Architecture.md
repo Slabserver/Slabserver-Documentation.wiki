@@ -74,9 +74,14 @@ In addition to the Proxy Databases, we use more MySQL databases in the main netw
   - Writes to this database to log player analytics
 
 As noted in the diagram, the Resource server does not interact with the Survival server directly, and vice versa. Players transferring from one server to another will go via the Proxy. The same is true of chatlogs too - note that messages are also not sent from the Resource Server to #ingamechat directly.
-<br>
+<br><br><br><br><br><br><br><br><br><br><br>
 
-# 
+## Backups
+
+Our backups work through a combination of [Restic](https://restic.net/) and [Backblaze](https://www.backblaze.com/b2/cloud-storage.html). Restic provides automated [incremental backups](https://en.wikipedia.org/wiki/Incremental_backup) solution for all our server data, while Backblaze provides us with insanely cheap external storage, to avoid the dedicated server being a single point of failure. We currently keep 30 days worth of incremental backups on Backblaze, to balance both the effectiveness of this backup with potential costs of storing this data for too long.
+
+![External Backups](https://github.com/Slabserver/Slabserver-Documentation/blob/main/backups/restic_backblaze.png?raw=true "Restic and Backblaze")
+
 Rendered with [Diagrams](https://diagrams.mingrammer.com) by mingrammer
 
 
