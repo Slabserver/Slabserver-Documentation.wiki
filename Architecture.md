@@ -74,7 +74,7 @@ In addition to the Proxy Databases, we use more MySQL databases in the main netw
   - Writes to this database to log player analytics
 
 As noted in the diagram, the Resource server does not interact with the Survival server directly, and vice versa. Players transferring from one server to another will go via the Proxy. The same is true of chatlogs too - note that messages are also not sent from the Resource Server to #ingamechat directly.
-<br><br><br>
+<br><br>
 
 ## Backups
 
