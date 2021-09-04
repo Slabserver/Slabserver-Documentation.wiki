@@ -49,11 +49,11 @@ Example options are:
 
 ## Accessing Pterodactyl
 
-When your Gamenight server has installed, you'll be provided with a username, password, and link to our Pterodactyl panel where you can manage your server. Upon logging in, you'll see the server overview page, where clicking on your gamenight server will navigate you to the Console.
+When your gamenight server has installed, you'll be provided with a username, password, and link to our Pterodactyl panel where you can manage your server. Upon logging in, you'll see the server overview page, where clicking on your gamenight server will navigate you to the Console.
 
 ## Console
 
-The Console tab allows you to start, restart, stop and kill your server, as well as running server commands. By default, your Gamenight server will be powered off, and needs to be started manually.
+The Console tab allows you to start, restart, stop and kill your server, as well as running server commands. By default, your gamenight server will be powered off, and needs to be started manually.
 
 ![Console UI](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/console.png?raw=true "Console UI")
 
@@ -69,7 +69,7 @@ For larger or more frequent file transfers, Pterodactyl supports SFTP access. Th
 
 # Backups
 
-The Backups tab allows you to have your Gamenight events or maps continue over several weeks, have a restore point for your events, or to provide a world download after an event.
+The Backups tab allows you to have your gamenight events or maps continue over several weeks, have a restore point for your events, or to provide a world download after an event.
 
 ![Backups UI](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/backups.png?raw=true "Backups UI")
 
