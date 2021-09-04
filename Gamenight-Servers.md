@@ -55,7 +55,7 @@ When your Gamenight server has installed, you'll be provided with a username, pa
 
 The Console tab allows you to start, restart, stop and kill your server, as well as running server commands. By default, your Gamenight server will be powered off, and needs to be started manually.
 
-![Pterodactyl Console](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/console.png?raw=true "Pterodactyl Console")
+![Console UI](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/console.png?raw=true "Console UI")
 
 ## File Manager
 
@@ -65,9 +65,13 @@ Prior to starting the server, only the `server.jar` and `server.properties` are 
 
 For larger or more frequent file transfers, Pterodactyl supports SFTP access. The credentials are available via the **Settings** tab.
 
+![File Manager UI](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/filemanager.png?raw=true "File Manager UI")
+
 # Backups
 
 The Backups tab allows you to have your Gamenight events or maps continue over several weeks, have a restore point for your events, or to provide a world download after an event.
+
+![Backups UI](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/backups.png?raw=true "Backups UI")
 
 ## Creating a backup
 
