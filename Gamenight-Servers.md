@@ -72,7 +72,7 @@ The Backups tab allows you to have your Gamenight events or maps continue over s
 
 To get started, Click **Create Backup**. No name is required for the backup, leaving this field blank will default to `'Backup at <date> <time>'`. There should be no need to ignore files, directories, or lock the backup.
 
-Backups take the form of `.tar.gz` files, and can be shared as such, and easily unzipped by common programs such as WinZip, 7Zip, WinRAR, or Archive Utility. 
+Backups take the form of `.tar.gz` files for easy sharing, and easily unzipped by common programs such as WinZip, 7Zip, WinRAR, or Archive Utility. 
 
 > Note: You may only create one backup at a time for gamenight servers.
 
