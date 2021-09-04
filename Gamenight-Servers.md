@@ -6,7 +6,7 @@ These servers automatically delete after 72 hours, meaning we take care of almos
 
 # Installing a Gamenight Server
 
-## Simple Installation
+## Basic Installation
 
 Simply type the `/gamenight` command to install a gamenight server. This will install the latest available [PaperMC](https://papermc.io/) version.
 
