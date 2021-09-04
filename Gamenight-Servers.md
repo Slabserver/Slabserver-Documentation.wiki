@@ -1,6 +1,6 @@
 # Overview
 
-The **Gamenight Server Installer** (_affectionately known as the Slabserver Server Server_) is a feature of our Discord Bots. It provides a temporary server in a matter of seconds, ready to configure with any Minecraft version, plugin, or map.
+The **Gamenight Server Installer** (_affectionately known as the Slabserver Server Server_) is a feature of our Discord Bots. It provides a temporary server in a matter of seconds, ready to configure in any way you desire, with any settings, plugin or map.
 
 These servers automatically delete after 72 hours, meaning we take care of almost all server management aspects, and allow you to focus on hosting your event.
 
