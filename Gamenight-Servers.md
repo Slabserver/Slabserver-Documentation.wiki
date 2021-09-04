@@ -12,7 +12,7 @@ Simply type the `/gamenight` command to install a gamenight server. This will in
 
 
 
-## Installing different Minecraft servers
+## Installing other Minecraft servers
 
 You can optionally provide a `server:` field, to install different Minecraft server types. The possible options are:
 
@@ -26,7 +26,7 @@ You can optionally provide a `server:` field, to install different Minecraft ser
 - The UHC server is identical to Paper, but installs the latest version of the UhcCore plugin alongside the server.
 - Vanilla is Mojang's own server files, with no plugin support but will allow you to access much older versions of Minecraft, as covered below.
 
-## Installing different Minecraft versions
+## Installing other Minecraft versions
 
 You can optionally provide a `version:` field, to install previous Minecraft versions. The versions you can install depends on the type of server you choose to install. 
 
