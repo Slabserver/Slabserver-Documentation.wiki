@@ -55,6 +55,7 @@ When your Gamenight server has installed, you'll be provided with a username, pa
 
 The Console tab allows you to start, restart, stop and kill your server, as well as running server commands. By default, your Gamenight server will be powered off, and needs to be started manually.
 
+![Pterodactyl Console](https://github.com/Slabserver/Slabserver-Documentation/blob/main/gamenight/console.png?raw=true "Pterodactyl Console")
 
 ## File Manager
 
