@@ -16,7 +16,7 @@ Simply type the `/gamenight` command to install a gamenight server. This will in
 
 You can optionally provide a `server:` field, to install different Minecraft server types. The possible options are:
 
-```
+```console
 /gamenight server:Paper (Recommended) 
 /gamenight server:Vanilla
 /gamenight server:UHC
