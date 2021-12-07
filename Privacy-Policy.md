@@ -7,7 +7,7 @@ We keep all the following information indefinitely (unless stated otherwise), or
 
 ---
 
-# In our whitelist application form, stored in our private #applications Discord channel:
+# In our whitelist application form, stored by Discord in our private #applications channel:
 
 - We store your Discord username, so that we can easily contact you outside of the game servers if required.
 
