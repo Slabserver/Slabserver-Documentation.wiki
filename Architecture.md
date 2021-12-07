@@ -37,6 +37,8 @@ We run bots on our dedicated server for the following use cases:
   - Posts Etho-themed welcome messages in #general. Assigns member the Inactive role if they do not speak in the Discord for three weeks.
 - __Music bot__
   - Plays YouTube and Soundcloud songs in our voice channels, utilising a [publicly available bot](https://github.com/jagrosh/MusicBot).
+- __ErGoBot__
+  - Runs automation tasks on our Pterodactyl servers based on API responses from external services, for example Mojang's version manifest.
 
 ## Proxy Servers
 Our proxy servers handle connections to all other game servers that sit 'below' them in the hierarchy.
