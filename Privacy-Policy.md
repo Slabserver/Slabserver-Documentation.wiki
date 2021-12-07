@@ -7,7 +7,7 @@ We keep all the following information indefinitely (unless stated otherwise), or
 
 ---
 
-# In our whitelist application form, which is stored on Google Drive:
+# In our whitelist application form, stored in our private #applications Discord channel:
 
 - We store your Discord username, so that we can easily contact you outside of the game servers if required.
 
@@ -51,7 +51,7 @@ This is also used to chart player activity in our monitoring tools, which is don
 
 - We log members joining or leaving the Discord. We also store a list of their Discord roles, to allow restoration of these roles when a user leaves and rejoins. <sup>1</sup>
 
-- We store the whitelist application form data, as part of the application bot files. This is done to reduce our reliance on Google Drive, and in the future will remove our dependancy on Google Drive completely.<sup>1</sup>
+- We store the whitelist application form data, as part of the application bot files.
 
 - We store the neccessary data for our features, when provided by user input. For example, reminders require your Discord ID, provided message, and how often these reminders should repeat.
 
