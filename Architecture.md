@@ -2,7 +2,9 @@
 
 <img align="right" width="100" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/dedicated/pterodactyl.png">
 
-Our game servers are hosted on a dedicated Ubuntu server in Pennsylvania, rented through Ionos. In order to configure and manage our game servers and various community bots, we utilise [Pterodactyl](https://pterodactyl.io/).
+Our game servers are hosted on a dedicated Ubuntu server in Pennsylvania, rented through Ionos as their [AR8-64 NVMe](https://www.ionos.ca/server-configurator?__sendingdata=1&cart.action=add-bundle&cart.bundle=tariff-bmc-arxl-64-nvme-bundle&packageselection=servers%2Famd-servers) offering.
+
+In order to configure and manage our game servers and various community bots, we utilise [Pterodactyl](https://pterodactyl.io/).
 
 ## Game Servers
 
