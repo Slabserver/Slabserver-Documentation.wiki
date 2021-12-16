@@ -34,14 +34,12 @@ You can optionally provide a `version:` field, to install previous Minecraft ver
 
 - For Vanilla Minecraft, the version must match one from the [Vanilla manifest](https://launchermeta.mojang.com/mc/game/version_manifest.json).
     
-    >Note: we can only support version Alpha 1.2.5 or higher. All snapshot and pre-release versions from the manifest are also supported.
+    >Note: we can only support release version 1.2.5 or higher. All snapshot and pre-release versions from the manifest are also supported.
 
 Example options are:
 ```console
 /gamenight version:1.15
 /gamenight server:UHC version:1.15
-/gamenight server:Vanilla version:a1.2.5
-/gamenight server:Vanilla version:b1.3_01
 /gamenight server:Vanilla version:20w06a
 ```
 
