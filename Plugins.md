@@ -38,7 +38,7 @@
 | [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) | Logs interactions in the world to a database |
 | [EntityDetection](https://www.spigotmc.org/resources/entitydetection-tile-entity-support.20588) | Helps with lagbusting |
 | [EntityGlo](https://github.com/Slabserver/EntityGlo)* | Helps with lagbusting and by making things shiny |
-| [InventoryRollback](https://www.spigotmc.org/resources/inventory-rollback.48074/) | We can bring back your stuff if you died to a glitch or bug |
+| [InventoryRollbackPlus](https://www.spigotmc.org/resources/inventory-rollback-plus-1-8-1-18-x.85811/) | We can bring back your stuff if you died to a glitch or bug |
 | [LuckPerms](https://luckperms.net/) | Handles permission groups of players |
 | [MarkerUtils](https://github.com/GoldenDelicios/MarkerUtils)* | Provides additional utilities for Dynmap markers |
 | [OpenInv](https://dev.bukkit.org/projects/openinv) | Allows remote access to player inventories and Ender Chests |
