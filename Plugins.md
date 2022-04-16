@@ -14,6 +14,7 @@
 | [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles Resource World infrastructure (Paper level) |
 | LightningFire* ** | Prevents lightning from starting fires and torching bases |
 | [RawStats](https://github.com/GoldenDelicios/RawStats)* | Can display various player stats in sidebar, fun game to play with the admods around |
+| Shrug* | Adds the `/shrug` command on our Survival server |
 | [ShulkerSaver](https://github.com/GoldenDelicios/ShulkerSaver)* | Prevents shulker boxes being eaten by the end platform |
 | [TAB](https://www.spigotmc.org/resources/tab-1-7-x-1-16-5-free-version.57806/) | Custom tablist |
 | [Venturechat](https://www.spigotmc.org/resources/venturechat.771/) | Cross-server chat |
