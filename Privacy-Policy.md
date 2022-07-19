@@ -11,7 +11,7 @@ We keep all the following information indefinitely (unless stated otherwise), or
 
 - We store your Discord username, so that we can easily contact you outside of the game servers if required.
 
-- We ask you for your reddit username, if you have one. This is optional and is done in order to give us more context on the type of person and player you are before being whitelisted.
+- We ask you for your Reddit username, if you have one. This is optional and is done in order to give us more context on the type of person and player you are before being whitelisted.
 
 - We ask you for the servers you are applying for. While you are whitelisted on every server if accepted, this is done so that we have can assign you relevant channels in Discord and see which servers are our most popular.
 
@@ -25,10 +25,11 @@ We keep all the following information indefinitely (unless stated otherwise), or
 
 - We ask you for your age. This is so that we can set our expectations for player maturity as well as to uphold, to the best of our knowledge, that all Discord members are over the age of 13 and therefore within Discord’s Terms of Service.
 
+- A copy of application form data is also stored on our dedicated server as part of the application bot's files. This allows us to correct information on applications if needed.
 
 ---
 
-# On our dedicated server, hosted by OVH in Canada:
+# On our dedicated server, hosted by Ionos in the United States:
 
 ## Game Servers
 
@@ -53,9 +54,9 @@ This is also used to chart player activity in our monitoring tools, which is don
 
 - We store the whitelist application form data, as part of the application bot files.
 
-- We store the neccessary data for our features, when provided by user input. For example, reminders require your Discord ID, provided message, and how often these reminders should repeat.
+- We store the necessary data for our features, when provided by user input. For example, reminders require your Discord ID, provided message, and how often these reminders should repeat.
 
-- We store the number of messages that new members send, as well as the last time each user sent a message, in order to provide the 'Snacker' and 'Inactive' role functionality.
+- We store the number of messages that new members send, as well as the last time each user sent a message, in order to provide the 'Snacker', 'Inactive', and 'Megaphone' role functionalities.
 
 <sup>1 These logs are also sent to a private staff channel in Discord. All staff Discord accounts are secured with 2 Factor Authentication.</sup>
 ## Server accounts
@@ -143,6 +144,6 @@ You may, at any point, object to our processing of your personal information on 
 While you have various rights relating to profiling and automated decision-making, we simply do not engage in either of these activities.
 
 ---
-Last Updated: 19th August 2021
+Last Updated: 19th July 2022
 
 [Previous Privacy Policy Update Link](https://archive.is/wip/Xk9H3)
