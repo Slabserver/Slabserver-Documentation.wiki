@@ -89,9 +89,11 @@ Please note that the above server data is also included in our server backups, w
 
 - Banned players. We may share information about banned players (their Discord name and/or Minecraft UUID and last known name, and a brief reason why they were banned) with the owners and admins of other Minecraft servers, most commonly those within the HermitCraft community. This information is shared so that servers can pay additional attention to players who have been banned from other servers in the community.
 
-## Mojang
+## Mojang / Microsoft
 
 - Our Minecraft servers are online servers, meaning that every time you log in, your Minecraft and/or Microsoft account is authenticated by Mojang. Mojang will therefore be made aware that you have logged into our server, and at what time.
+
+- We prevent, via plugins, any chat messages being shared with Mojang or Microsoft through the [Player Reporting tool](https://www.minecraft.net/en-us/article/addressing-player-chat-reporting-tool) introduced in 1.19.2. The only exception to this is our vanilla 'snapshot' server, or any servers created using the `/gamenight` temporary servers (unless the host manually adds a plugin to mitigate it).
 
 
 ## Discord
