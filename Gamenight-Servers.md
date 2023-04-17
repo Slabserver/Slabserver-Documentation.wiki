@@ -24,9 +24,9 @@ You can optionally provide a `server:` field, to install different Minecraft ser
 /gamenight server:UHC
 ```
 
-- Paper is our recommended type of server installation due to offering plugins and better performance.
-- The UHC server is identical to Paper, but installs the latest version of the UhcCore plugin alongside the server.
-- Vanilla is Mojang's own server files, with no plugin support but will allow you to access much older versions of Minecraft, as covered below.
+- **Paper** is our recommended type of server installation due to offering plugins and better performance.
+- **UHC** is identical to Paper, but installs the latest version of the UhcCore plugin alongside the server.
+- **Vanilla** is Mojang's own server files, with no plugin support but will allow you to access much older versions of Minecraft, as covered below.
 
 ## Installing other Minecraft versions
 
