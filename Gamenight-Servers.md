@@ -1,8 +1,8 @@
 # Overview
 
-The **Gamenight Server Installer** (_affectionately known as the Slabserver Server Server_) is a feature of our Discord Bots. It provides a temporary server in a matter of seconds, ready to configure in any way you desire, with any settings, plugin or map.
+The **Gamenight Server Installer** (_affectionately known as the Slabserver Server Server_) is a feature of our Discord Bots. It provides a temporary server in a matter of seconds, ready to be configured in any way you desire, with any settings, plugins, or maps.
 
-These servers automatically delete after 72 hours, meaning we take care of almost all server management aspects, and allow you to focus on hosting your event.
+These servers automatically delete after 72 hours, meaning we take care of almost all server management aspects and allow you to focus on organizing your gamenight.
 
 _If you are looking to run a longer-term server or gamenight that would span several weeks, the staff team can create a gamenight server without auto-deletion. Please request one from a member of staff or via Modmail, along with a brief justification._
 
