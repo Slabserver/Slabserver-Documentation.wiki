@@ -4,6 +4,8 @@ The **Gamenight Server Installer** (_affectionately known as the Slabserver Serv
 
 These servers automatically delete after 72 hours, meaning we take care of almost all server management aspects, and allow you to focus on hosting your event.
 
+If you are looking to run a longer-term server or gamenight that would span several weeks, the staff team can create a gamenight server without auto-deletion. Please request one from a member of staff or via Modmail, along with a brief justification.
+
 # Installing a Gamenight Server
 
 ## Basic Installation
