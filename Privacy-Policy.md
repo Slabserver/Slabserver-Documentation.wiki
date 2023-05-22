@@ -1,9 +1,9 @@
 # **What do we collect, what gets shared, and why?**
 
-We collect a variety of information in order to run this community as effectively and efficiently as possible. As we rent a dedicated server for hosting our community servers, it is our duty to have this privacy policy in place and make it explicitly clear what data we collect and store, and what gets shared.
+We collect a variety of information in order to operate our community effectively and efficiently. It is therefore our duty to provide a privacy policy regarding our data collection, storage, and sharing practices, in accordance with the General Data Protection Regulation (GDPR).
 
 
-We keep all the following information indefinitely (unless stated otherwise), or until you request its removal. Please note that data regarding any ban, mute, and/or warning records by us will not be removed, in order to enforce these punishments.
+We keep all the following information indefinitely (unless otherwise stated), or until you request its removal. Please note that data regarding any ban, mute, and/or warnings will not be removed, as per our processing rights in Article 6(1)(a) & Recital 49 of GDPR.
 
 ---
 
@@ -106,12 +106,16 @@ We do not share any other information with any third party.
 ---
 # What others may share
 
-Recorded Footage and Streams. Members playing on our servers can record or stream their perspectives, which may include your in-game words and actions, and audio if you are in a voice call with them. As an additional courtesy, we expect members to give at least five minutes warning in our in-game chats before they begin streaming. The exception to this is any events organised in advance in our #announcements and #gamenight Discord channels.
+## Recorded footage and streams
+Members playing on our servers can record or stream their perspectives, which may include your in-game words and actions, and audio if you are in a voice call with them. As an additional courtesy, we expect members to give at least five minutes warning in our in-game chats before they begin streaming. The exception to this is any events organised in advance in our #announcements and #gamenight Discord channels.
+
+## Gamenight server logs
+Our gamenight servers feature custom Log4J configuration to avoid member IP addresses appearing in the server logs. Owing to the freedom our gamenight servers offer, methods remain where members could modify the server  further and revert the logging to the default Minecraft settings. We strongly discourage any such modifications to these server settings.
 
 ---
 # Your rights
 
-The data we keep about you is your data. Under the General Data Protection Regulation, you have certain rights regarding data protection and transparency. **We apply these rights to every single member, not just those situated in the EU**. These rules are as follows:
+The data we keep about you is your data. Under GDPR [Articles 12 - 22](https://gdpr-info.eu/chapter-3/), you have certain rights regarding data protection and transparency. **We apply these rights to every single member, not just those situated in the EU**. These rights are as follows:
 
 * 1.	The right to be informed
 
@@ -127,9 +131,9 @@ If what we know about you is wrong, you have the right to correct it. Please con
 
 * 4.	The right to erasure
 
-This is your right to be forgotten. If you don’t want us to have your personal information anymore, you can ask us to get rid of it. Any data regarding a ban, mute, and/or warning records by us will not be removed, in order to enforce these punishments, but anything else can be removed.
+This is your right to be forgotten. If you don’t want us to have your personal information anymore, you can ask us to remove it. Any data regarding bans, mutes, and warnings will not be removed in order to enforce these punishments, as per our processing rights in Article 6(1)(a) & Recital 49 of GDPR.
 
-* 5.	The right to restrict processing
+* 5.	The right to restriction of processing
 
 If you think something is going wrong, you can ask us to stop doing anything with your data for a while - even deleting it - while you or we investigate it.
 
@@ -146,6 +150,4 @@ You may, at any point, object to our processing of your personal information on 
 While you have various rights relating to profiling and automated decision-making, we simply do not engage in either of these activities.
 
 ---
-Last Updated: 19th July 2022
-
-[Previous Privacy Policy Update Link](https://archive.is/wip/Xk9H3)
+Last Updated: 22nd May 2023 | [Previous Privacy Policy Updates](https://github.com/Slabserver/Slabserver-Documentation/wiki/Privacy-Policy/_history)
