@@ -82,7 +82,7 @@ As noted in the diagram, the Resource server does not interact with the Survival
 
 ## Backups
 
-Our backups work through a combination of [Restic](https://restic.net/) and [Backblaze](https://www.backblaze.com/b2/cloud-storage.html). Restic provides automated [incremental backups](https://en.wikipedia.org/wiki/Incremental_backup) solution for all our server data, while Backblaze provides us with insanely cheap external storage, to avoid the dedicated server being a single point of failure. We currently keep 30 days worth of incremental backups on Backblaze, to balance both the effectiveness of this backup with potential costs of storing this data for too long.
+Our backups work through a combination of [Restic](https://restic.net/) and [Backblaze](https://www.backblaze.com/b2/cloud-storage.html). Restic provides automated [incremental backups](https://en.wikipedia.org/wiki/Incremental_backup) solution for all our server data, while Backblaze provides us with insanely cheap external storage, to avoid the dedicated server being a single point of failure. We currently keep between 28 and 42 days worth of incremental backups on Backblaze, to balance the effectiveness of this backup, with the costs of storing and pruning this data. Pruning to 28 days is run on the 1st and 15th of each month.
 
 ![External Backups](https://github.com/Slabserver/Slabserver-Documentation/blob/main/backups/restic_backblaze.png?raw=true "Restic and Backblaze")
 
