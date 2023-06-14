@@ -12,7 +12,7 @@
 | [FastChunkPregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) | Used to pre-generate chunks, primarily in the Resource World |
 | Fireworks* | Adds firework recipes to the crafting recipe book |
 | [Gatekeeper](https://github.com/Slabserver/Gatekeeper)* | Handles Resource World infrastructure (Paper level) |
-| LightningFire* ** | Prevents lightning from starting fires and torching bases |
+| [LightningFire](https://www.spigotmc.org/resources/lightning-fire.64389/)* ** | Prevents lightning from starting fires and torching bases |
 | [RawStats](https://github.com/GoldenDelicios/RawStats)* | Can display various player stats in sidebar, fun game to play with the admods around |
 | Shrug* | Adds the `/shrug` command on our Survival server |
 | [ShulkerSaver](https://github.com/GoldenDelicios/ShulkerSaver)* | Prevents shulker boxes being eaten by the end platform |
