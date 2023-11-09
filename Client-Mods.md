@@ -9,7 +9,7 @@
 
 ## Partially allowed
 - Schematic blueprint mods (e.g. Litematica). "Printer" or "Easy place" features are not allowed.
-- Mini-map mods are allowed, but cave views must be disabled.
+- Mini-map mods are allowed, but cave views and entity radars must be disabled.
 - Tweakeroo: Changing brightness, disabling fog, auto clicking, and shulker box previews are allowed. Free-cam and inventory features (e.g. auto tool switching) are not allowed.
 
 ## Banned
