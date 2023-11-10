@@ -14,5 +14,3 @@ We permit two types of macros on the server:
 - Any action that can be achieved by just weighing down a button on your mouse or keyboard on a vanilla Minecraft client, such as holding right click for an AFK fish farm.
   - This includes repeated actions on a timer _(e.g. swinging a sword)_ or delay _(e.g. swinging a sword with a 1.5 second delay)_, as this is achievable through Minecraft and OS settings without the use of mods or external programs.
   - This applies whether your game is focused or unfocused, otherwise certain behaviour would only be achievable for those with secondary devices or VMs.
-
-If you have any further questions, especially in regards to a new macro, please contact the staff team and we'd be more than happy to clarify these rules further.
