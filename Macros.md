@@ -1,14 +1,13 @@
 **Note: If you have any further questions in regards to our macro rulesets, please contact the staff team and we'll be more than happy to clarify these rules further.**
 
 ## Banned
-
-In general, automation macros are not permitted on Slabserver. This includes mods such as Inventory Tweaks, which include macros as part of its features.
+In general, automation macros are not permitted on Slabserver. This includes most mods which include macros as part of its features.
 
 ## Partially allowed
-Blueprint/schematic mods such as Schematica or Litematica are allowed, however, the "Printer" or "Easy place" features that automatically place blocks for you are not.
+- Blueprint/schematic mods such as Schematica or Litematica are allowed, however, the "Printer" or "Easy place" features that automatically place blocks for you are not.
+- Inventory features are partially allowed, see this [page](Client-Mods) for more details.
 
 ## Allowed
-
 We permit two types of macros on the server: 
 - Auto-join scripts to rejoin the server after our daily server restarts.
 - Any action that can be achieved by just weighing down a button on your mouse or keyboard on a vanilla Minecraft client, such as holding right click for an AFK fish farm.
