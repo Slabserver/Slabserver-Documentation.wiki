@@ -10,7 +10,7 @@ Villagers turn out to be terrible performance hogs. For trading halls, it'd be b
 
 * Make sure the villagers aren't perpetually scared by zombies, because it'll a) cause small calculation bursts and b) spawn golems that'll cost even more performance in the long run. Breaking line of sight should do the trick.
 
-![qGyd83k](https://github.com/Slabserver/Slabserver-Lag/assets/72826160/d6997700-b664-4387-993a-bcbd4da849fc)
+![image](https://github.com/Slabserver/Slabserver-Documentation/assets/72826160/ac587f82-c4a2-4dca-86fc-7fa029043280)
 
 ### **Automatic Farms**
 
@@ -24,7 +24,7 @@ For automatic farms in general (private or public), it'd be best practice to:
 
 * Same as for trading halls: for bigger farms that do a lot of mob spawning or item dropping, please make sure they're only loaded separately when intended to be!
 
-![image](https://github.com/Slabserver/Slabserver-Lag/assets/72826160/f6eb3178-0f6e-4370-9655-193c138d15bc)
+![image](https://github.com/Slabserver/Slabserver-Documentation/assets/72826160/7fe4f901-852f-4ba7-b724-164ab848a011)
 
 ### **Bunched Up Mobs**
 
@@ -34,4 +34,4 @@ For automatic farms in general (private or public), it'd be best practice to:
 
 * If you cannot avoid keeping multiple mobs in a smaller chamber, make sure to use vines (any vine should work) to reduce collisions!
 
-![image](https://github.com/Slabserver/Slabserver-Lag/assets/72826160/41260c43-5bd9-4095-a3df-578c0c700cbd)
+![image](https://github.com/Slabserver/Slabserver-Documentation/assets/72826160/0872376a-191b-43f6-81a3-3dc4f335456c)
