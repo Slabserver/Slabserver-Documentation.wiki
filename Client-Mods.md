@@ -22,7 +22,7 @@
 - Some inventory management features are allowed:
   - Item scrolling ¹
   - Moving multiple stacks at a time (e.g. "Move matching items" in Inventory Profiles Next)
-  - Continuous crafting
+  - Continuous crafting ²
   - Inventory sorting ¹, limited to your own inventory and containers. Do not sort other people's items without their permission.
   - Auto refill of items in hand slots, except for totems, potions, or other items that give a competitive advantage over other players.
   - Other features are not allowed. Please contact staff if you'd like to see other features considered.
@@ -32,6 +32,7 @@
   - Getting an alternative perspective of the immediate surroundings visible to you. e.g. the exterior of a build on the surface, or the interior of a room you are in.
 
 ¹ Inventory features like chest sorting and item scrolling may spam CoreProtect logs and make it extremely difficult to perform container checks. Keep this in mind if you'd like your valuables to be protected from theft.
+² Allowed as long as the feature emulates a simple "click and drag" macro, e.g. the one from Inventory Profiles Next. One-click crafters, e.g. from Item Scroller, are not allowed.
 
 ## Not allowed
 - Free camera is not allowed for the following uses
