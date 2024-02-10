@@ -32,6 +32,7 @@
   - Getting an alternative perspective of the immediate surroundings visible to you. e.g. the exterior of a build on the surface, or the interior of a room you are in.
 
 ¹ Inventory features like chest sorting and item scrolling may spam CoreProtect logs and make it extremely difficult to perform container checks. Keep this in mind if you'd like your valuables to be protected from theft.
+
 ² Allowed as long as the feature emulates a simple "click and drag" macro, e.g. the one from Inventory Profiles Next. One-click crafters, e.g. from Item Scroller, are not allowed.
 
 ## Not allowed
