@@ -11,7 +11,7 @@ In order to configure and manage our game servers and various community bots, we
 Pterodactyl runs all of our game servers in isolated Docker containers. We can then manage these game servers through the Pterodactyl UI panel, as well as the SFTP access it provides.
 ![Pterodactyl](https://github.com/Slabserver/Slabserver-Documentation/blob/main/game_servers/game_servers_ungrouped.png?raw=true "Pterodactyl")
 
-We use two BungeeCord servers, referred to as our Proxy server, to connect several servers together. These Proxies makes maintaining our whitelist easy across all these servers, and Proxy 1 plays an instrumental role in the Resource World experience. This is explained further below.
+We use two BungeeCord servers, referred to as our Proxy server, to connect several servers together. These Proxies help to keep our whitelist and banlist consistent across all of these servers, and Proxy 1 plays an instrumental role in the Resource World experience. This is explained further below.
 
 While all these servers sit alongside each other, the diagram below represents the visual hierarchy that takes place.
 
@@ -50,9 +50,11 @@ Our proxy servers handle connections to all other game servers that sit 'below' 
 
 - __Whitelist database__
   - Writes to this database to whitelist new players.
+    - _NB: Our whitelist applies to all servers within both proxy servers._
   - Reads from this database to authenticate connections.
 - __AdvancedBan database__
-  - Reads from this database to prevent banned members connecting.
+  - Reads from this database to prevent banned members connecting
+    - _NB: Our banlist applies to all servers within both proxy servers._
 - __LuckPerms database__
   - Reads from this database to synchronise permissions across the Bungee network.
 - __PremiumVanish database__
