@@ -1,3 +1,7 @@
+## Assets & Resources
+**Slabserver Logo & Usage Guidelines**
+https://drive.google.com/drive/u/0/folders/1erZkdfw9Ym-RjhfrptnPUNZEeTh8gah5
+
 ## Resource packs
 **Christmas resource packs:**  
 2021: https://slabserver.org/Slabmas_2021.zip  
