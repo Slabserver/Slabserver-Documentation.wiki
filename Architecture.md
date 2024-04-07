@@ -53,7 +53,7 @@ Our proxy servers handle connections to all other game servers that sit 'below' 
     - _NB: Our whitelist applies to all servers within both proxy servers._
   - Reads from this database to authenticate connections.
 - __AdvancedBan database__
-  - Reads from this database to prevent banned members connecting
+  - Reads from this database to prevent banned members connecting.
     - _NB: Our banlist applies to all servers within both proxy servers._
 - __LuckPerms database__
   - Reads from this database to synchronise permissions across the Bungee network.
