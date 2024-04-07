@@ -20,7 +20,7 @@ https://drive.google.com/file/d/1-DDVtweI3WE860q7MkB0jiJzZ8r_b4yk/view?usp=shari
 **Dungeons and Icy City Competition (2022 Christmas event):**  
 https://drive.google.com/drive/folders/1LjlqheV82B_VOqO3cwmjCOajVisVSeln?usp=share_link
 
-**Slabserver Season 1 (Partial) (2015):**
+**Slabserver Season 1 (Incomplete, saved with World Downloader Mod) (2015):**
 http://slabserver.org/slabservers1.zip
 
 **Slabserver Season 2 (2016-2019):**  
