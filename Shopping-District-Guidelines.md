@@ -30,6 +30,8 @@ To help keep the Shopping District in tiptop shape, we have put together some gu
 
 * Buildings should be lag-conscious. Do not overuse chests, shulker boxes, item frames, or other blocks/entities which can negatively affect frame rates or server performance.
 
+* Refrain from using active beacons in your shop.
+
 ### Building boundaries:
 
 * Keep buildings sufficiently spaced apart, with at least enough space for a horse to travel through.
@@ -46,7 +48,7 @@ To help keep the Shopping District in tiptop shape, we have put together some gu
 
 * At the beginning of each month, the SDCC will post an "Activity Checker" on each shop, usually in the form of a map in an item frame.
 
-* Shop owners may indicate activity by returning the map and item frame to the Taxes building in the north-east corner of the Shopping District.
+* Shop owners may indicate activity by returning the map and item frame to the Taxes building in the center of the Shopping District.
 
 * Shops that miss multiple activity checkers, are infrequently or poorly stocked or otherwise infrequently used, or otherwise violate the guidelines above are subject to the removal process.
 
