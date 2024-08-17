@@ -28,6 +28,9 @@ Google Drive: https://drive.google.com/uc?export=download&id=1odz9aLPtIXgmWwSFXI
 MEGA: https://mega.nz/#!4VFwRIBC!MzzfVBhCOrZdYvvIO5_s2CDvyXn7gxWpRzHKB8QcBKM  
 Torrent: https://cdn.discordapp.com/attachments/549320896590905344/1069376256157687828/Slabserver_Prelease.zip.torrent
 
+**Slabserver Season 3 (2019-2024):**
+https://slabserver.org/downloads/Slabserver_S3.zip
+
 **TerraFirmaCraft (2022):**  
 Google Drive (temporary): https://drive.google.com/file/d/1tNCYKn7YiPnzQ8MOUkNNoJXYhX8CjFDk/view?usp=sharing  
 Torrent: https://cdn.discordapp.com/attachments/209248383750242304/928847664978726943/SlabTFC.zip.torrent
