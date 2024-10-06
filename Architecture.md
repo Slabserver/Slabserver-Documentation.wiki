@@ -2,9 +2,9 @@
 
 <img align="right" width="100" src="https://github.com/Slabserver/Slabserver-Documentation/blob/main/dedicated/pterodactyl.png">
 
-Our game servers are hosted on a dedicated Ubuntu server in Pennsylvania, rented through Ionos as their [AR8-64 NVMe](https://www.ionos.ca/server-configurator?__sendingdata=1&cart.action=add-bundle&cart.bundle=tariff-bmc-arxl-64-nvme-bundle&packageselection=servers%2Famd-servers) offering.
+Our game servers are hosted on a dedicated Ubuntu server in Falkenstein, Germany, rented from Hetzner as a custom [AX42](https://www.hetzner.com/dedicated-rootserver/ax42/configurator) machine. Alongside the standard 2x 512GB SSDs configured in RAID, we’ve added a 1TB SSD for non-Survival game servers, and a 22TB HDD for backups and cold storage.
 
-In order to configure and manage our game servers and various community bots, we utilise [Pterodactyl](https://pterodactyl.io/).
+To configure and manage our game servers and various community bots on this Ubuntu server, we rely on the [Pterodactyl](https://pterodactyl.io/) server management panel.
 
 ## Game Servers
 
