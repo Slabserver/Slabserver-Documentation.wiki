@@ -29,7 +29,7 @@ We keep all the following information indefinitely (unless otherwise stated), or
 
 ---
 
-# On our dedicated server, hosted by Ionos in the United States:
+# On our dedicated server, hosted by Hetzner in Germany:
 
 ## Game Servers
 
@@ -150,4 +150,4 @@ You may, at any point, object to our processing of your personal information on 
 While you have various rights relating to profiling and automated decision-making, we simply do not engage in either of these activities.
 
 ---
-Last Updated: 22nd May 2023 | [Previous Privacy Policy Updates](https://github.com/Slabserver/Slabserver-Documentation/wiki/Privacy-Policy/_history)
+Last Updated: 7th October 2024 | [Previous Privacy Policy Updates](https://github.com/Slabserver/Slabserver-Documentation/wiki/Privacy-Policy/_history)
