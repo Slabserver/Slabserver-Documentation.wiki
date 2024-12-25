@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 # **What do we collect, what gets shared, and why?**
 
 We collect a variety of information in order to operate our community effectively and efficiently. It is therefore our duty to provide a privacy policy regarding our data collection, storage, and sharing practices, in accordance with the General Data Protection Regulation (GDPR).
