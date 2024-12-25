@@ -1,1 +1,2 @@
-Welcome to the Slabserver-Documentation wiki!
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
