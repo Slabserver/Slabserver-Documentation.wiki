@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 To help keep the Shopping District in tiptop shape, we have put together some guidelines. Please make sure you're adhering to these guidelines, and helping to remind your fellow community members of them too.
 
 ### Enforcement:
