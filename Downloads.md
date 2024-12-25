@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
 ## Assets & Resources
 **Slabserver Logo & Usage Guidelines:**
 https://drive.google.com/drive/u/0/folders/1erZkdfw9Ym-RjhfrptnPUNZEeTh8gah5
