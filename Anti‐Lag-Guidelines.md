@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 Some dos and don'ts in regards to lag on Slabserver. Please try and stick to this, in order to ensure a smooth and enjoyable gaming experience for everyone!
 
 ### **Villagers & Trading halls**
