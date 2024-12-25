@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 # Ban policies
 
 ## AdvancedBan
