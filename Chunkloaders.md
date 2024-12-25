@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 # Chunkloaders
 
 To ensure server performance and a smooth experience for all players on Slabserver, chunkloaders must follow the guidelines below.
