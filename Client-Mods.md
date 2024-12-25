@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 **Note: This is not a comprehensive list, just the ones we've been asked to give an explicit opinion on. Feel free to ask staff about a mod, and we'll list it here too.**
 
 ## Allowed
