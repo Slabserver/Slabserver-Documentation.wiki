@@ -1,3 +1,6 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+---
+
 **Note: If you have any further questions in regards to our macro rulesets, please contact the staff team and we'll be more than happy to clarify these rules further.**
 
 ## Banned
