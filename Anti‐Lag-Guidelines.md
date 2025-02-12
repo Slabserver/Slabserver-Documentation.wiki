@@ -1,4 +1,5 @@
-# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org)!
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 ---
 
 Some dos and don'ts in regards to lag on Slabserver. Please try and stick to this, in order to ensure a smooth and enjoyable gaming experience for everyone!
